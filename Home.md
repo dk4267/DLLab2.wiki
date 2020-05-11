@@ -240,9 +240,17 @@ Steps:
 1.	Compare the results for the CNN model and the LSTM model on the movie review dataset from the last two problems.
 The results of the two models were quite similar, and the losses were almost exactly equal between the two models. However, the LSTM model had a slightly better accuracy than the CNN model. Therefore, though the two models gave very similar results, the LSTM model was slightly more accurate, and is the model that will be used going forward in this problem. 
 
+2. 2.	Run a grid search on the LSTM model to find the optimal batch size and number of epochs.
+ ![image](https://user-images.githubusercontent.com/46935624/81519018-62cdde80-9305-11ea-883b-03cd119ab3e9.png)
+
+Output:
+None
+
 Results:
+Unfortunately, the grid search took longer than expected (over 6 hours), and there was not enough time to determine the results. However, the code used is included, and what would have been done afterward would be to plug in the batch size and epoch results into the model’s fit function, and print the results for loss and accuracy after these hyperparameters were changed.
 
 Limitations:
+The obvious limitation in this case was time – the amount of time to run the grid search was underestimated, so we were not able to complete this part of the lab.
 
 **Problem 7**
 
